@@ -12,3 +12,5 @@ Extension is based on jQuery component and runs smoothly with eZ JS Core.
 For better faceting results we created new type of field for Solr.
 Existing `ezf_df_text` can be used but it likes to concatenate words
 so suggestions will not be relevant.
+
+**Official status:** Officially Approved for Exponential 6.

@@ -3,6 +3,7 @@
     <metadata>
         <name>Netgen Suggest</name>
         <version>1.0</version>
+        <status>approved</status>
         <copyright>Copyright (C) 2011 Netgen d.o.o.</copyright>
         <license>GNU General Public License v2.0</license>
         <info_url>http://projects.ez.no/ngsuggest</info_url>

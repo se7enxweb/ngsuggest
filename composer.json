@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/ngsuggest",
+    "description": "This extension implements drop down suggestions on search fields using eZ Find/Solr facets. When user starts to type letters in search box suggestions are shown",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/ngsuggest",
+    "authors": [
+        {
+            "name": "netgen",
+            "homepage": "https://github.com/netgen",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/ngsuggest/issues",
+        "source": "https://github.com/se7enxweb/ngsuggest"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "ngsuggest",
+        "exponential-extension-name": "ngsuggest",
+        "ezpublish-legacy-extension-name": "ngsuggest"
+    }
+}
